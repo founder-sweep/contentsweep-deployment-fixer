@@ -1,13 +1,15 @@
 # Deployment Fixer integration
 
 <!-- contentsweep-proven-capability:begin -->
-**Fully capable of supported static FastAPI container assessments and advisory ECS prerequisites through hosted MCP or free local tools.**
+> Review this Dockerized FastAPI service before I put it on ECS Express.
 
-Proven static FastAPI deployment assessments with file-linked blockers and support checks. Repeatable hosted and free local demos; no builds or AWS actions.
+Review a Dockerized FastAPI app before an ECS Express deployment. Return file-linked blockers and an advisory plan for supported stateless apps.
 
-The repeatable cases show reload/root-user blockers with file evidence, a supported assessment, and stateful input rejected without a hosted debit. Both execution modes passed, with no image build or AWS action.
+Read-only bounded static FastAPI assessment. No imports, builds, cloud credentials, AWS execution, automatic fixes, runtime readiness assurance or infrastructure cost quote. Five trials per verified organization; $20/10 hosted plans. Free local tools. Supported completed assessments count even when blocked; unsupported/incomplete/platform failures do not.
 
-[Inspect the result and repeat the demo](https://mcp.contentsweep.ai/deployment-fixer/demos/fastapi-assessment) · [Runnable package](demo/README.md) · [Capability and verification details](CAPABILITIES.md)
+The demo shows reload and root-user blockers with file evidence, a supported assessment, and an unsupported stateful input without a hosted debit.
+
+[Agent setup](https://mcp.contentsweep.ai/deployment-fixer/docs) · [Runnable workflow](https://mcp.contentsweep.ai/deployment-fixer/demos/fastapi-assessment) · [Recorded output](https://mcp.contentsweep.ai/deployment-fixer/demos/fastapi-assessment/expected.json)
 <!-- contentsweep-proven-capability:end -->
 
 

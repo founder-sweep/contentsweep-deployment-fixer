@@ -1,6 +1,6 @@
 ---
 name: review-fastapi-deployment
-description: Assess a stateless FastAPI container's source and configuration with Deployment Fixer and prepare an advisory ECS Express plan. Use before a cloud deployment review; this skill performs no builds, AWS actions or automatic fixes.
+description: "Review a Dockerized FastAPI app before an ECS Express deployment. Return file-linked blockers and an advisory plan for supported stateless apps."
 ---
 
 # Review a FastAPI deployment
