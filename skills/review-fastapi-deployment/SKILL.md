@@ -1,6 +1,6 @@
 ---
 name: review-fastapi-deployment
-description: "Review a Dockerized FastAPI app before an ECS Express deployment. Return file-linked blockers and an advisory plan for supported stateless apps."
+description: "Review a FastAPI container for ECS Express before anyone touches AWS. Review a Dockerized FastAPI app before an ECS Express deployment. Return file-linked blockers and an advisory plan for supported stateless apps."
 ---
 
 # Review a FastAPI deployment
@@ -18,3 +18,13 @@ Review file/line findings, application scope, start command, port, health-route 
 For hosted use, read [the workflow](references/hosted-workflow.md) before uploading or reserving a credit. Keep source/config files selected and bounded; exclude credentials and private environment files.
 
 Deliver the assessment verdict, evidence, unresolved gaps and advisory review checklist. A completed assessment with blocking findings still consumes one hosted plan. Suggested resource lists describe contemplated resources; nothing has been created. Infrastructure cost is unquoted. No code imports, builds, image pulls, cloud credentials, automatic fixes, AWS execution or rollback occur through this product. The user's instruction to assess does not authorize later deployment or source edits.
+
+<!-- contentsweep-workflow-handoff:begin -->
+
+## Workflow handoff
+
+A static assessment with file-linked blockers and a checklist of the remaining image, IAM and runtime prerequisites.
+
+[Example inputs, setup and recorded output](https://mcp.contentsweep.ai/deployment-fixer/docs#workflow-handoff).
+
+<!-- contentsweep-workflow-handoff:end -->
