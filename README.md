@@ -37,6 +37,16 @@ Use upload → preview → quote → explicit authorized start → bounded polli
 
 Uploads accept 1–200 relative Python, Dockerfile and text configuration files, 1 MiB/file, 10 MiB source and 12 MiB encoded. Exclude private environment/credential files. Source expires in 24h, reports in 7d, operational receipts in 30d; financial identities remain separately. No imports, builds, image pulls, cloud credentials, resource changes, automatic fixes, runtime readiness verification or infrastructure cost quote.
 
+## FastAPI release preflight
+
+Run your Dockerfile lint, then hand the deployment reviewer the static assessment. From the public example repository, run the following after installing the reviewed local wheel:
+
+```sh
+.venv-deployment-fixer/bin/deployfixer demo/fixtures/blocked/source --format json > ecs-express-review.json
+```
+
+Check the report verdict even when the command exits 0. The blocked example points to reload and root execution in the Dockerfile. For an approved candidate, run the same command with `demo/fixtures/supported/source` and give the deployer the report with the image, task roles, service port and health path to verify. The AWS reviewer can then run the account-side prerequisite check. [Hadolint CLI](https://github.com/hadolint/hadolint#cli) · [AWS ECS Express prerequisites](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/express-service-getting-started.html)
+
 ## Examples and distribution
 
 The checked-in `examples/` contain owned synthetic inputs and qualified reference reports. Install the maintained skill using the public-source instructions below. The engine and MCP connection are separate setup steps. `server.json` describes the hosted MCP interface; catalog acceptance and client qualification are tracked separately. Internal qualification does not establish customer adoption.

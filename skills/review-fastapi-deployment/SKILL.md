@@ -27,4 +27,6 @@ A static assessment with file-linked blockers and a checklist of the remaining i
 
 [Example inputs, setup and recorded output](https://mcp.contentsweep.ai/deployment-fixer/docs#workflow-handoff).
 
+[Run the FastAPI release preflight](https://github.com/founder-sweep/contentsweep-deployment-fixer#fastapi-release-preflight)
+
 <!-- contentsweep-workflow-handoff:end -->
