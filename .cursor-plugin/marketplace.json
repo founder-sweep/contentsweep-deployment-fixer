@@ -2,7 +2,7 @@
   "name": "contentsweep-deployment-fixer",
   "owner": {
     "name": "Content Sweep LLC",
-    "email": "founder@contentsweep.ai"
+    "email": "founder@sameagolstudios.com"
   },
   "metadata": {
     "description": "Proven static FastAPI deployment assessments with file-linked blockers and support checks. Repeatable hosted and free local demos; no builds or AWS actions."
