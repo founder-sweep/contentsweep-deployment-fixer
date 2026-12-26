@@ -12,7 +12,7 @@ Read `manifest.json`, `expected.json`, and the fixtures before running. The walk
 
 Read the existing `review-fastapi-deployment` skill and its companion setup/tool references. Then follow `AGENT_PROMPT.md`. Create a dedicated Python 3.12+ environment and install `mcp>=2.3,<3`. Configure CONTENTSWEEP_DEPLOYMENT_FIXER_API_KEY privately in your environment; never paste its value into prompts, command arguments, URLs or source control.
 
-These commands are qualified on macOS and Linux. Follow [client setup](https://github.com/founder-sweep/contentsweep-deployment-fixer/blob/main/CLIENTS.md) for runtime installation. Use that environment’s Python to run the demo.
+These commands are qualified on macOS and Linux. Follow [client setup](https://github.com/SameagolStudios/contentsweep-deployment-fixer/blob/main/CLIENTS.md) for runtime installation. Use that environment’s Python to run the demo.
 
 For deterministic verification from this repository root:
 

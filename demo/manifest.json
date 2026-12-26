@@ -24,7 +24,7 @@
     "local_only": true
   },
   "skill": "review-fastapi-deployment",
-  "repository": "https://github.com/founder-sweep/contentsweep-deployment-fixer",
+  "repository": "https://github.com/SameagolStudios/contentsweep-deployment-fixer",
   "pricing": "Five trials per verified organization; $20/10 hosted plans. Free local tools. Supported completed assessments count even when blocked; unsupported/incomplete/platform failures do not.",
   "scope": "Read-only bounded static FastAPI assessment. No imports, builds, cloud credentials, AWS execution, automatic fixes, runtime readiness assurance or infrastructure cost quote.",
   "cases": [
